@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+
+# Maven local installation (not the wrapper)
+apache-maven-*/
+
+# Dependencies
+node_modules/
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+frontend/dist/
+backend/target/
+
+# Logs
+*.log
+
+# Docker
+mysql_data/
